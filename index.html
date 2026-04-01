@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trading Landing Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      body {
+        background-color: #0b0f19;
+        color: #fff;
+        font-family: "Inter", sans-serif;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5 {
+        font-family: "Orbitron", sans-serif;
+        letter-spacing: 1px;
+      }
+
+      .gradient-text {
+        background: linear-gradient(90deg, #22c55e, #4ade80, #22d3ee);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .navbar {
+        background: transparent;
+        position: absolute;
+        width: 100%;
+        z-index: 10;
+      }
+
+      /* HERO VIDEO */
+      .hero {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .hero video {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        min-width: 100%;
+        min-height: 100%;
+        transform: translate(-50%, -50%);
+        z-index: -1;
+        filter: brightness(0.4);
+      }
+
+      .btn-custom {
+        background: #22c55e;
+        border: none;
+      }
+      .btn-custom:hover {
+        background: #16a34a;
+      }
+
+      .section {
+        padding: 80px 0;
+      }
+
+      .card {
+        background: #111827;
+        border: none;
+        border-radius: 15px;
+        color: #fff;
+      }
+
+      .card h5,
+      .card h4 {
+        color: #ffffff;
+      }
+
+      .card p {
+        color: #e5e7eb;
+      }
+
+      .mentor-img {
+        border-radius: 20px;
+        max-width: 100%;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      }
+
+      .testimonial {
+        font-style: italic;
+      }
+
+      @media (max-width: 768px) {
+        .hero {
+          height: 80vh;
+          padding: 20px;
+        }
+
+        .hero h1 {
+          font-size: 28px;
+        }
+
+        .hero p {
+          font-size: 14px;
+        }
+
+        .navbar {
+          background: #020617;
+          position: relative;
+        }
+
+        .navbar .btn {
+          margin-top: 10px;
+        }
+
+        .mentor-img {
+          width: 100%;
+          margin-top: 20px;
+        }
+
+        .section img {
+          width: 100%;
+        }
+
+        .section {
+          padding: 50px 20px;
+        }
+
+        h2 {
+          font-size: 22px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+
+        a[href*="wa.me"] {
+          width: 55px;
+          height: 55px;
+          font-size: 26px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">TradePro</a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#course">Course</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimoni">Testimoni</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-custom ms-2" href="#">Join Now</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO VIDEO -->
+    <section class="hero">
+      <video autoplay muted loop playsinline>
+        <source src="14806456_1920_1080_50fps.mp4" type="video/mp4" />
+      </video>
+
+      <div class="container" data-aos="fade-up">
+        <h1 class="display-4 fw-bold gradient-text">
+          Belajar Trading Dari Nol Sampai Profit
+        </h1>
+        <p class="lead">
+          Mentoring, signal, dan strategi trading yang sudah terbukti
+        </p>
+        <a href="#" class="btn btn-custom btn-lg mt-3">Gabung Sekarang</a>
+      </div>
+    </section>
+
+    <!-- ABOUT + MENTOR -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6" data-aos="fade-right">
+            <h2>Belajar Langsung Dari Mentor</h2>
+            <p>
+              Mentor berpengalaman yang sudah terjun langsung di dunia trading
+              dan menghasilkan profit konsisten.
+            </p>
+            <ul>
+              <li>✔ 5+ Tahun pengalaman trading</li>
+              <li>✔ Ratusan member aktif</li>
+              <li>✔ Strategi simple & powerful</li>
+            </ul>
+          </div>
+
+          <div class="col-md-6 text-center" data-aos="fade-left">
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a"
+              class="mentor-img"
+              alt="mentor"
+              width="300"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFIT PROOF -->
+    <section class="section bg-dark text-center">
+      <div class="container">
+        <h2 class="mb-5" data-aos="fade-up">Profit Proof</h2>
+        <div class="row">
+          <div class="col-md-4" data-aos="zoom-in">
+            <img
+              src="https://images.unsplash.com/photo-1640340434855-6084b1f4901c"
+              class="img-fluid rounded mb-3"
+            />
+            <p>+120% Profit</p>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <img
+              src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3"
+              class="img-fluid rounded mb-3"
+            />
+            <p>+85% Profit</p>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <img
+              src="https://images.unsplash.com/photo-1621504450181-5d356f61d307"
+              class="img-fluid rounded mb-3"
+            />
+            <p>+200% Profit</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section text-center bg-dark">
+      <div class="container">
+        <h5 class="mb-4">Fitur yang Kami Tawarkan</h5>
+        <div class="row">
+          <div class="col-md-4" data-aos="zoom-in">
+            <div class="card p-4">
+              <i class="fas fa-chart-line fa-2x mb-3"></i>
+              <h5>Strategi Terbukti</h5>
+              <p>Metode trading profesional</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card p-4">
+              <i class="fas fa-users fa-2x mb-3"></i>
+              <h5>Mentoring</h5>
+              <p>Bimbingan langsung</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card p-4">
+              <i class="fas fa-bolt fa-2x mb-3"></i>
+              <h5>Signal Harian</h5>
+              <p>Peluang setiap hari</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSE -->
+    <section id="course" class="section text-center">
+      <div class="container">
+        <h2 class="mb-5" data-aos="fade-up">Paket Belajar Trading</h2>
+        <div class="row">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="card p-4">
+              <h4>Basic</h4>
+              <p>Untuk pemula</p>
+              <h3>Rp 299K</h3>
+              <a href="#" class="btn btn-custom">Daftar</a>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card p-4">
+              <h4>Pro</h4>
+              <p>Untuk trader serius</p>
+              <h3>Rp 799K</h3>
+              <a href="#" class="btn btn-custom">Daftar</a>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card p-4">
+              <h4>VIP</h4>
+              <p>Full mentoring</p>
+              <h3>Rp 1.5JT</h3>
+              <a href="#" class="btn btn-custom">Daftar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section id="testimoni" class="section text-center bg-dark">
+      <div class="container">
+        <h2 class="mb-4" data-aos="fade-up">Apa Kata Mereka?</h2>
+        <div class="row">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="card p-4 testimonial">
+              "Saya akhirnya profit konsisten!"
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card p-4 testimonial">"Mentornya jelas banget"</div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card p-4 testimonial">"Signalnya akurat!"</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section text-center">
+      <div class="container" data-aos="zoom-in">
+        <h2>Mulai Trading Sekarang</h2>
+        <a href="#" class="btn btn-custom btn-lg mt-3">Gabung Sekarang</a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light pt-5 pb-3">
+      <div class="container">
+        <div class="row">
+          <!-- Company -->
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">PT TradePro Indonesia</h5>
+            <p>
+              Platform edukasi trading terpercaya untuk membantu Anda mencapai
+              profit konsisten.
+            </p>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">Contact</h5>
+            <p>Email: support@tradepro.com</p>
+            <p>WhatsApp: +62 812-3456-7890</p>
+            <p>Location: Indonesia</p>
+          </div>
+
+          <!-- Social Media -->
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">Follow Us</h5>
+            <a href="#" class="text-light me-3 fs-5"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="text-light me-3 fs-5"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="#" class="text-light me-3 fs-5"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a href="#" class="text-light fs-5"
+              ><i class="fab fa-telegram"></i
+            ></a>
+          </div>
+        </div>
+
+        <hr style="border-color: #444" />
+
+        <div class="text-center">
+          <p class="mb-0">
+            &copy; 2026 PT TradePro Indonesia. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+    <a
+      href="https://wa.me/6281234567890"
+      target="_blank"
+      style="
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        color: white;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        z-index: 999;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        text-decoration: none;
+      "
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1000 });
+    </script>
+  </body>
+</html>
